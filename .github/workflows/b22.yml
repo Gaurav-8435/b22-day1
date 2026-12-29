@@ -1,6 +1,8 @@
 name: work od day 1
 
-on: workflow_dispatch
+on:
+  push:
+    branches: [ main ]
 
 jobs:
   Addision:
