@@ -10,6 +10,12 @@ jobs:
     steps:
     - name : adding two numbers
       run : expr 4 + 9
+  
+  subtraction:
+    runs-on: ubuntu-latest
+    steps:
+    - name : subtracting two numbers
+      run : expr 9 - 4
 
     
         
