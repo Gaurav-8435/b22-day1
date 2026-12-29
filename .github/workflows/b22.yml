@@ -1,0 +1,13 @@
+name: work od day 1
+
+on: workflow_dispatch
+
+jobs:
+  Addision:
+    runs-on: ubuntu-latest
+    steps:
+    - name : adding two numbers
+      run : expr 4 + 9
+
+    
+        
