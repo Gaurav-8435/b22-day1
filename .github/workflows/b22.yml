@@ -1,16 +1,21 @@
 name: my first workflow
 
-on: workflow_dispatch
-
+on: 
+  push:
+    branches: [ main ]
+  
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - name: git clone 
-        run: git clone https://github.com/Gaurav-8435/b22-day1.git
+        run: |
+             git clone https://github.com/Gaurav-8435/b22-day1.git
+             cd b22-day1
+            
+      - name: docker version
+        run: docker --version
 
-      - name: verify git clone
-        run: ls -la b22-day1
         
 
     
