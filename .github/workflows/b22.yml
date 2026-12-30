@@ -18,10 +18,13 @@ jobs:
              docker build -t my-image .
              docker images
              docker ps
+
       - name: tag docker image
         run: |
-             docker tag my-image 517723528338.dkr.ecr.us-east-1.amazonaws.com/b22-gaurav:latest
+             docker tag my-image 517723528338.dkr.ecr.ap-south-1.amazonaws.com/b22:latest
              docker images
+             docker ps
+             
       - name: aws credentials
         uses: aws-actions/configure-aws-credentials@v1
         with:
