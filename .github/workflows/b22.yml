@@ -11,15 +11,15 @@ jobs:
       - name: git clone 
         run: |
              git clone https://github.com/Gaurav-8435/b22-day1.git
-             cd b22-day1
             
       - name: create docker image
         run: |
+             cd b22-day1
              docker build -t my-image .
              docker images
              docker ps
 
-             
+
 
              
         
