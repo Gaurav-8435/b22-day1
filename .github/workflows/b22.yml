@@ -18,10 +18,10 @@ jobs:
              docker build -t my-image .
              docker images
              docker ps
-
-
-
-             
+      - name: tag docker image
+        run: |
+             docker tag my-image 517723528338.dkr.ecr.us-east-1.amazonaws.com/b22-gaurav:latest
+             docker images
         
 
     
